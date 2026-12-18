@@ -1,17 +1,17 @@
 {
   "files": {
     "main.css": "/santu-portfolio/static/css/main.0f7cca06.css",
-    "main.js": "/santu-portfolio/static/js/main.5b9b3646.js",
+    "main.js": "/santu-portfolio/static/js/main.80c01798.js",
     "static/js/453.53102088.chunk.js": "/santu-portfolio/static/js/453.53102088.chunk.js",
     "static/media/rise-avenue.png": "/santu-portfolio/static/media/rise-avenue.672db3ae3ee18e7139c4.png",
     "static/media/shubh-spin.png": "/santu-portfolio/static/media/shubh-spin.fd534138fc06d024dea9.png",
     "index.html": "/santu-portfolio/index.html",
     "main.0f7cca06.css.map": "/santu-portfolio/static/css/main.0f7cca06.css.map",
-    "main.5b9b3646.js.map": "/santu-portfolio/static/js/main.5b9b3646.js.map",
+    "main.80c01798.js.map": "/santu-portfolio/static/js/main.80c01798.js.map",
     "453.53102088.chunk.js.map": "/santu-portfolio/static/js/453.53102088.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.0f7cca06.css",
-    "static/js/main.5b9b3646.js"
+    "static/js/main.80c01798.js"
   ]
 }
