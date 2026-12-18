@@ -1,19 +1,19 @@
 {
   "files": {
-    "main.css": "/santu-portfolio/static/css/main.a75307fc.css",
-    "main.js": "/santu-portfolio/static/js/main.52e58f85.js",
+    "main.css": "/santu-portfolio/static/css/main.0f7cca06.css",
+    "main.js": "/santu-portfolio/static/js/main.3598fc72.js",
     "static/js/453.53102088.chunk.js": "/santu-portfolio/static/js/453.53102088.chunk.js",
     "static/media/vpn.png": "/santu-portfolio/static/media/vpn.e05f7daf7b2aada9bc3d.png",
     "static/media/rise-avenue.png": "/santu-portfolio/static/media/rise-avenue.672db3ae3ee18e7139c4.png",
     "static/media/shubh-spin.png": "/santu-portfolio/static/media/shubh-spin.fd534138fc06d024dea9.png",
     "static/media/copeople.png": "/santu-portfolio/static/media/copeople.d67f7e541d45db45cf45.png",
     "index.html": "/santu-portfolio/index.html",
-    "main.a75307fc.css.map": "/santu-portfolio/static/css/main.a75307fc.css.map",
-    "main.52e58f85.js.map": "/santu-portfolio/static/js/main.52e58f85.js.map",
+    "main.0f7cca06.css.map": "/santu-portfolio/static/css/main.0f7cca06.css.map",
+    "main.3598fc72.js.map": "/santu-portfolio/static/js/main.3598fc72.js.map",
     "453.53102088.chunk.js.map": "/santu-portfolio/static/js/453.53102088.chunk.js.map"
   },
   "entrypoints": [
-    "static/css/main.a75307fc.css",
-    "static/js/main.52e58f85.js"
+    "static/css/main.0f7cca06.css",
+    "static/js/main.3598fc72.js"
   ]
 }
